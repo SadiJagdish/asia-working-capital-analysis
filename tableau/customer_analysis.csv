@@ -1,0 +1,61 @@
+customer_id,customer_name,country,industry,risk_category,credit_terms_days,sales_hkd,open_ar_hkd,overdue_ar_hkd,avg_days_overdue_weighted,invoice_count
+CUST037,Nova Industries 37,Malaysia,Construction,Low,30,4695195.85,1977012.64,1705921.53,223.6,30
+CUST012,Blue Holdings 12,Hong Kong,Construction,Low,45,3484517.88,1850699.26,1595937.76,312.1,24
+CUST031,Apex Supply 31,Malaysia,Technology,Low,30,4608785.4,1547585.36,1490745.78,308.3,34
+CUST049,Summit Group 49,Malaysia,Hospitality,Medium,30,4036896.37,1647976.81,1466302.28,229.6,26
+CUST026,Metro Industries 26,Malaysia,Retail,High,30,3392711.88,1402108.68,1402108.68,242.7,27
+CUST020,Vertex Supply 20,India,Manufacturing,Medium,45,3877159.09,1391197.31,1258328.41,151.3,29
+CUST040,Harbor Solutions 40,Singapore,Hospitality,Medium,45,3079018.66,1254651.96,1254651.96,245.2,22
+CUST041,Harbor Solutions 41,Hong Kong,Retail,High,45,2731704.94,1158772.37,1158772.37,379.6,22
+CUST042,Metro Solutions 42,Thailand,Healthcare,Medium,60,3798456.63,1143475.96,1143475.96,294.6,26
+CUST046,Blue Trading 46,Hong Kong,Healthcare,Low,75,3517195.7,1835031.85,1130417.95,271.5,29
+CUST035,Nova Trading 35,Singapore,Healthcare,Low,45,2121215.81,1156129.73,1126825.79,157.9,12
+CUST057,Apex Trading 57,Malaysia,Healthcare,Low,45,3214066.76,1223388.55,1104431.31,264.8,21
+CUST047,Summit Supply 47,India,Technology,Low,30,3119260.18,1400149.33,1031216.72,206.0,28
+CUST050,Prime Trading 50,Thailand,Retail,High,45,2834394.61,1217297.35,1028523.6,234.1,24
+CUST005,Harbor Holdings 05,Hong Kong,Hospitality,Low,30,2504379.82,999746.11,983968.86,323.2,23
+CUST022,Harbor Solutions 22,Thailand,Retail,Low,60,3484548.26,1150806.21,983707.2,334.2,26
+CUST045,Crown Industries 45,India,Retail,Medium,45,4574056.44,1868668.0,979611.18,304.5,37
+CUST052,Nova Industries 52,Malaysia,Manufacturing,Low,30,2726647.74,1108025.44,973966.49,283.1,23
+CUST007,Metro Trading 07,India,Healthcare,Low,45,3913619.42,1597365.09,936316.95,370.4,27
+CUST003,Summit Supply 03,Singapore,Technology,Low,30,2847640.75,921558.82,921558.82,245.8,23
+CUST032,Apex Industries 32,Hong Kong,Retail,Low,30,3565155.04,1281822.9,906029.39,298.4,29
+CUST036,Apex Holdings 36,Thailand,Healthcare,Low,60,2777567.56,1278575.79,868488.77,112.7,23
+CUST010,Nova Industries 10,Malaysia,Logistics,Low,30,1914765.21,853060.47,853060.47,343.6,20
+CUST011,Harbor Group 11,Malaysia,Manufacturing,Low,30,3334428.09,852997.3,852997.3,211.6,26
+CUST002,Crown Trading 02,Hong Kong,Technology,Low,45,2633980.59,826210.95,826210.95,176.3,21
+CUST027,Vertex Trading 27,Hong Kong,Logistics,Low,45,3384594.52,1565697.17,783381.66,293.5,30
+CUST006,Nova Trading 06,Malaysia,Hospitality,Medium,30,2995755.74,939350.02,732343.08,224.9,31
+CUST019,Harbor Holdings 19,Singapore,Hospitality,Low,45,2340144.18,760439.92,671787.43,229.7,21
+CUST029,Crown Holdings 29,Singapore,Healthcare,Low,30,2491798.07,809156.71,669091.56,325.7,25
+CUST016,Vertex Industries 16,Thailand,Manufacturing,Medium,30,3281183.1,798686.47,668736.14,218.1,26
+CUST008,Nova Supply 08,Thailand,Manufacturing,Medium,75,3223542.09,1181695.65,637337.71,228.0,29
+CUST023,Harbor Supply 23,India,Retail,Low,75,3144408.0,1066859.91,623244.76,274.0,26
+CUST017,Metro Holdings 17,India,Technology,Low,45,1965242.0,1286372.04,620636.59,282.6,17
+CUST009,Blue Industries 09,Malaysia,Healthcare,Medium,30,2792434.03,642732.69,612559.87,137.2,26
+CUST021,Crown Group 21,Hong Kong,Logistics,Low,60,4669525.82,1661499.31,607117.75,247.9,29
+CUST058,Harbor Holdings 58,Malaysia,Manufacturing,Low,30,2141322.54,604639.25,604639.25,104.8,16
+CUST013,Orbit Group 13,Thailand,Healthcare,Low,60,2322465.8,1061209.96,604326.98,432.2,23
+CUST030,Vertex Supply 30,Malaysia,Hospitality,Low,30,2867329.97,570368.72,570368.72,222.1,31
+CUST024,Blue Industries 24,India,Construction,Low,30,2812785.58,566471.64,566471.64,309.2,29
+CUST056,Summit Holdings 56,Malaysia,Healthcare,Low,75,2354569.56,709617.92,554997.41,140.7,25
+CUST028,Crown Industries 28,Thailand,Manufacturing,Low,45,2737468.05,559448.71,546502.03,395.3,21
+CUST054,Metro Holdings 54,India,Retail,Low,30,2244879.31,1000704.71,545424.49,250.0,23
+CUST044,Apex Holdings 44,India,Manufacturing,Medium,30,2973141.88,738707.25,535675.33,200.6,29
+CUST014,Apex Industries 14,Malaysia,Logistics,Low,30,1556863.34,924532.8,529048.84,243.4,18
+CUST025,Apex Supply 25,India,Manufacturing,Low,45,2557540.64,528752.13,528752.13,206.8,25
+CUST018,Harbor Supply 18,Singapore,Hospitality,Medium,30,2177246.57,643200.28,526279.67,223.0,23
+CUST060,Apex Group 60,India,Technology,Low,45,2379111.88,1069855.72,497522.18,149.6,21
+CUST001,Apex Holdings 01,Hong Kong,Manufacturing,Low,30,2703108.53,573960.69,486783.03,157.6,25
+CUST039,Nova Trading 39,India,Healthcare,High,45,3304541.32,948681.41,482673.88,118.8,31
+CUST059,Crown Trading 59,Thailand,Retail,High,30,2190016.38,629954.17,469396.85,164.2,18
+CUST033,Metro Holdings 33,Singapore,Hospitality,Low,30,2270799.45,644916.92,467743.25,273.3,21
+CUST048,Blue Supply 48,India,Manufacturing,Medium,30,1902342.77,421133.25,387816.52,186.1,21
+CUST004,Orbit Industries 04,India,Hospitality,Medium,45,1617778.21,433597.79,353930.39,204.7,18
+CUST034,Blue Solutions 34,India,Construction,Medium,75,2939550.04,1072083.22,295364.82,178.3,28
+CUST043,Harbor Industries 43,Thailand,Manufacturing,Medium,30,1869710.42,286105.76,286105.76,129.1,19
+CUST053,Metro Supply 53,India,Logistics,Low,60,1976075.81,280917.51,280917.51,265.1,21
+CUST055,Crown Industries 55,Hong Kong,Manufacturing,Low,30,1264400.69,317757.72,276098.25,264.2,18
+CUST051,Nova Supply 51,Hong Kong,Construction,Low,45,1867289.71,394176.53,235954.0,457.0,19
+CUST038,Harbor Group 38,Thailand,Hospitality,Low,30,1903571.74,521576.11,128542.05,144.0,17
+CUST015,Summit Supply 15,Hong Kong,Healthcare,Medium,30,2257319.67,286257.94,79879.58,328.7,18

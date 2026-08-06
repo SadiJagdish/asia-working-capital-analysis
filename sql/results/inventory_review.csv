@@ -1,0 +1,31 @@
+stock_code,item_description,country,category,inventory_value_hkd,inventory_age_days,review_status
+STK0278,Sensor 0278,India,Tools,376120.17,410,Review >365 days
+STK0098,Fastener 0098,Hong Kong,IT,339639.60000000003,312,Review 181-365 days
+STK0184,Sensor 0184,India,Safety,260408.72000000003,162,Normal review
+STK0280,Valve 0280,Malaysia,Stationery,179161.19999999998,491,Review >365 days
+STK0015,Cable 0015,India,Consumables,174208.32,192,Review 181-365 days
+STK0277,Cable 0277,Malaysia,Stationery,143747.74,237,Review 181-365 days
+STK0052,Coupling 0052,Singapore,Tools,142461.84,181,Review 181-365 days
+STK0047,Sensor 0047,Singapore,Consumables,138166.99000000002,238,Review 181-365 days
+STK0233,Fitting 0233,Singapore,Safety,123462.5,515,Review >365 days
+STK0246,Coupling 0246,Thailand,Mechanical,119809.92,258,Review 181-365 days
+STK0114,Pump 0114,Hong Kong,Consumables,113728.79,411,Review >365 days
+STK0191,Fastener 0191,Thailand,Piping,108196.17,203,Review 181-365 days
+STK0180,Cable 0180,Hong Kong,Safety,106499.66,208,Review 181-365 days
+STK0160,Valve 0160,India,IT,104201.04000000001,25,Normal review
+STK0154,Coupling 0154,Malaysia,Consumables,99381.59999999999,150,Normal review
+STK0117,Sensor 0117,Thailand,Electrical,85676.94,424,Review >365 days
+STK0076,Coupling 0076,Singapore,Electrical,84812.72,204,Review 181-365 days
+STK0091,Fastener 0091,Thailand,Stationery,84284.64,232,Review 181-365 days
+STK0266,Pump 0266,Thailand,Piping,84196.43000000001,426,Review >365 days
+STK0085,Cable 0085,Hong Kong,Piping,82476.68,193,Review 181-365 days
+STK0271,Tool 0271,Malaysia,Mechanical,79726.08,204,Review 181-365 days
+STK0124,Panel 0124,Thailand,Piping,78853.5,108,Normal review
+STK0198,Coupling 0198,Singapore,Stationery,77425.59999999999,361,Review 181-365 days
+STK0273,Pump 0273,India,Electrical,76468.04999999999,68,Normal review
+STK0261,Panel 0261,Malaysia,Safety,75739.9,16,Normal review
+STK0012,Sensor 0012,India,Consumables,75094.08,304,Review 181-365 days
+STK0145,Seal 0145,Thailand,Tools,72891.88,190,Review 181-365 days
+STK0081,Fitting 0081,Hong Kong,Tools,71178.74,344,Review 181-365 days
+STK0017,Panel 0017,Thailand,Mechanical,71051.40000000001,508,Review >365 days
+STK0055,Fastener 0055,India,Safety,68670.9,343,Review 181-365 days

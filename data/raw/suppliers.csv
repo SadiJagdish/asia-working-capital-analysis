@@ -1,0 +1,36 @@
+supplier_id,supplier_name,country,currency,payment_terms_days
+SUP001,Golden Supply 01,Hong Kong,HKD,75
+SUP002,Evergreen Components 02,Hong Kong,HKD,60
+SUP003,Pacific Supply 03,Thailand,THB,75
+SUP004,Global Components 04,Japan,JPY,75
+SUP005,Global Industrial 05,Malaysia,MYR,30
+SUP006,Evergreen Industrial 06,Malaysia,MYR,75
+SUP007,Golden Components 07,Thailand,THB,75
+SUP008,Pioneer Materials 08,Singapore,SGD,75
+SUP009,United Components 09,South Korea,KRW,75
+SUP010,Evergreen Supply 10,South Korea,KRW,75
+SUP011,United Materials 11,Thailand,THB,60
+SUP012,Pioneer Supply 12,Thailand,THB,45
+SUP013,Golden Supply 13,Singapore,SGD,60
+SUP014,Evergreen Materials 14,Japan,JPY,30
+SUP015,Global Trading 15,India,INR,45
+SUP016,Pacific Trading 16,Hong Kong,HKD,45
+SUP017,Evergreen Industrial 17,China,CNY,60
+SUP018,Pioneer Trading 18,Singapore,SGD,30
+SUP019,Eastern Industrial 19,India,INR,30
+SUP020,Evergreen Industrial 20,Thailand,THB,30
+SUP021,Evergreen Materials 21,China,CNY,60
+SUP022,Golden Industrial 22,India,INR,45
+SUP023,Golden Trading 23,Japan,JPY,30
+SUP024,Pioneer Industrial 24,Thailand,THB,60
+SUP025,Golden Industrial 25,Malaysia,MYR,60
+SUP026,Golden Supply 26,Hong Kong,HKD,30
+SUP027,Evergreen Industrial 27,Japan,JPY,45
+SUP028,United Trading 28,South Korea,KRW,45
+SUP029,Pacific Supply 29,Malaysia,MYR,60
+SUP030,Pacific Components 30,China,CNY,60
+SUP031,United Components 31,India,INR,30
+SUP032,Eastern Components 32,Hong Kong,HKD,45
+SUP033,Alliance Industrial 33,Singapore,SGD,60
+SUP034,Pioneer Industrial 34,Thailand,THB,45
+SUP035,Global Materials 35,Thailand,THB,75

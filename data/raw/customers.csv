@@ -1,0 +1,61 @@
+customer_id,customer_name,country,industry,credit_terms_days,credit_limit_hkd,risk_category,currency
+CUST001,Apex Holdings 01,Hong Kong,Manufacturing,30,400000,Low,HKD
+CUST002,Crown Trading 02,Hong Kong,Technology,45,250000,Low,HKD
+CUST003,Summit Supply 03,Singapore,Technology,30,1200000,Low,SGD
+CUST004,Orbit Industries 04,India,Hospitality,45,600000,Medium,INR
+CUST005,Harbor Holdings 05,Hong Kong,Hospitality,30,600000,Low,HKD
+CUST006,Nova Trading 06,Malaysia,Hospitality,30,600000,Medium,MYR
+CUST007,Metro Trading 07,India,Healthcare,45,1200000,Low,INR
+CUST008,Nova Supply 08,Thailand,Manufacturing,75,1800000,Medium,THB
+CUST009,Blue Industries 09,Malaysia,Healthcare,30,250000,Medium,MYR
+CUST010,Nova Industries 10,Malaysia,Logistics,30,850000,Low,MYR
+CUST011,Harbor Group 11,Malaysia,Manufacturing,30,1800000,Low,MYR
+CUST012,Blue Holdings 12,Hong Kong,Construction,45,1800000,Low,HKD
+CUST013,Orbit Group 13,Thailand,Healthcare,60,1200000,Low,THB
+CUST014,Apex Industries 14,Malaysia,Logistics,30,600000,Low,MYR
+CUST015,Summit Supply 15,Hong Kong,Healthcare,30,400000,Medium,HKD
+CUST016,Vertex Industries 16,Thailand,Manufacturing,30,400000,Medium,THB
+CUST017,Metro Holdings 17,India,Technology,45,1200000,Low,INR
+CUST018,Harbor Supply 18,Singapore,Hospitality,30,250000,Medium,SGD
+CUST019,Harbor Holdings 19,Singapore,Hospitality,45,250000,Low,SGD
+CUST020,Vertex Supply 20,India,Manufacturing,45,250000,Medium,INR
+CUST021,Crown Group 21,Hong Kong,Logistics,60,600000,Low,HKD
+CUST022,Harbor Solutions 22,Thailand,Retail,60,1800000,Low,THB
+CUST023,Harbor Supply 23,India,Retail,75,1800000,Low,INR
+CUST024,Blue Industries 24,India,Construction,30,400000,Low,INR
+CUST025,Apex Supply 25,India,Manufacturing,45,250000,Low,INR
+CUST026,Metro Industries 26,Malaysia,Retail,30,1200000,High,MYR
+CUST027,Vertex Trading 27,Hong Kong,Logistics,45,400000,Low,HKD
+CUST028,Crown Industries 28,Thailand,Manufacturing,45,1200000,Low,THB
+CUST029,Crown Holdings 29,Singapore,Healthcare,30,1800000,Low,SGD
+CUST030,Vertex Supply 30,Malaysia,Hospitality,30,400000,Low,MYR
+CUST031,Apex Supply 31,Malaysia,Technology,30,1200000,Low,MYR
+CUST032,Apex Industries 32,Hong Kong,Retail,30,600000,Low,HKD
+CUST033,Metro Holdings 33,Singapore,Hospitality,30,1200000,Low,SGD
+CUST034,Blue Solutions 34,India,Construction,75,850000,Medium,INR
+CUST035,Nova Trading 35,Singapore,Healthcare,45,600000,Low,SGD
+CUST036,Apex Holdings 36,Thailand,Healthcare,60,250000,Low,THB
+CUST037,Nova Industries 37,Malaysia,Construction,30,1200000,Low,MYR
+CUST038,Harbor Group 38,Thailand,Hospitality,30,250000,Low,THB
+CUST039,Nova Trading 39,India,Healthcare,45,250000,High,INR
+CUST040,Harbor Solutions 40,Singapore,Hospitality,45,400000,Medium,SGD
+CUST041,Harbor Solutions 41,Hong Kong,Retail,45,600000,High,HKD
+CUST042,Metro Solutions 42,Thailand,Healthcare,60,1200000,Medium,THB
+CUST043,Harbor Industries 43,Thailand,Manufacturing,30,250000,Medium,THB
+CUST044,Apex Holdings 44,India,Manufacturing,30,250000,Medium,INR
+CUST045,Crown Industries 45,India,Retail,45,250000,Medium,INR
+CUST046,Blue Trading 46,Hong Kong,Healthcare,75,400000,Low,HKD
+CUST047,Summit Supply 47,India,Technology,30,1200000,Low,INR
+CUST048,Blue Supply 48,India,Manufacturing,30,400000,Medium,INR
+CUST049,Summit Group 49,Malaysia,Hospitality,30,1800000,Medium,MYR
+CUST050,Prime Trading 50,Thailand,Retail,45,1200000,High,THB
+CUST051,Nova Supply 51,Hong Kong,Construction,45,600000,Low,HKD
+CUST052,Nova Industries 52,Malaysia,Manufacturing,30,400000,Low,MYR
+CUST053,Metro Supply 53,India,Logistics,60,1200000,Low,INR
+CUST054,Metro Holdings 54,India,Retail,30,600000,Low,INR
+CUST055,Crown Industries 55,Hong Kong,Manufacturing,30,1200000,Low,HKD
+CUST056,Summit Holdings 56,Malaysia,Healthcare,75,600000,Low,MYR
+CUST057,Apex Trading 57,Malaysia,Healthcare,45,600000,Low,MYR
+CUST058,Harbor Holdings 58,Malaysia,Manufacturing,30,1800000,Low,MYR
+CUST059,Crown Trading 59,Thailand,Retail,30,1800000,High,THB
+CUST060,Apex Group 60,India,Technology,45,400000,Low,INR

@@ -1,0 +1,25 @@
+view_type,country,label,metric_value,metric_name,sort_order
+CCC by Country,Hong Kong,Hong Kong,152.59808304419573,CCC Days,1
+DSO by Country,Hong Kong,Hong Kong,222.87055499066847,DSO Days,1
+CCC by Country,Thailand,Thailand,115.4219539379225,CCC Days,1
+DSO by Country,Thailand,Thailand,207.4984023244822,DSO Days,1
+CCC by Country,Malaysia,Malaysia,159.0281005713905,CCC Days,1
+DSO by Country,Malaysia,Malaysia,200.90924899943036,DSO Days,1
+CCC by Country,Singapore,Singapore,63.90257448915156,CCC Days,1
+DSO by Country,Singapore,Singapore,196.75886622530402,DSO Days,1
+CCC by Country,India,India,132.64474190523242,CCC Days,1
+DSO by Country,India,India,177.36936409466762,DSO Days,1
+Top Overdue Customers,Malaysia,Nova Industries 37,1690128.1850692902,Overdue AR HKD,1
+Top Overdue Customers,Hong Kong,Blue Holdings 12,1583711.78858556,Overdue AR HKD,2
+Top Overdue Customers,Malaysia,Apex Supply 31,1465748.1548034,Overdue AR HKD,3
+Top Overdue Customers,Malaysia,Summit Group 49,1441511.3553715,Overdue AR HKD,4
+Top Overdue Customers,Malaysia,Metro Industries 26,1369654.30149364,Overdue AR HKD,5
+Top Overdue Customers,Singapore,Harbor Solutions 40,1252274.9012645101,Overdue AR HKD,6
+Top Overdue Customers,India,Vertex Supply 20,1246851.6868525199,Overdue AR HKD,7
+Top Overdue Customers,Hong Kong,Harbor Solutions 41,1141641.00296697,Overdue AR HKD,8
+Top Overdue Customers,Singapore,Nova Trading 35,1120608.4567346002,Overdue AR HKD,9
+Top Overdue Customers,Thailand,Metro Solutions 42,1116357.75681065,Overdue AR HKD,10
+Inventory Aging,All,0-90,1189099.27,Inventory HKD,1
+Inventory Aging,All,91-180,1483983.19,Inventory HKD,2
+Inventory Aging,All,181-365,4050023.32,Inventory HKD,3
+Inventory Aging,All,365+,2664021.76,Inventory HKD,4

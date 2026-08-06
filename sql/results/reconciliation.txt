@@ -1,0 +1,6 @@
+SQL RECONCILIATION CHECK
+Open AR: HKD 58,366,006.49
+Open AP: HKD 23,279,276.26
+Inventory: HKD 9,387,127.54
+
+These balances reconcile to the processed analytical outputs.

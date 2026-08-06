@@ -1,0 +1,281 @@
+stock_code,item_description,category,warehouse,country,quantity_on_hand,unit_cost_hkd,last_movement_date
+STK0001,Cable 0001,IT,Singapore WH-1,Singapore,28,102.76,2026-01-14
+STK0002,Panel 0002,Safety,India WH-3,India,49,421.66,2026-01-27
+STK0003,Valve 0003,Stationery,Hong Kong WH-3,Hong Kong,119,422.3,2025-08-05
+STK0004,Seal 0004,Stationery,Thailand WH-2,Thailand,42,182.95,2026-01-25
+STK0005,Cable 0005,Mechanical,Malaysia WH-2,Malaysia,48,452.16,2025-12-27
+STK0006,Cable 0006,Consumables,Thailand WH-2,Thailand,30,345.94,2025-03-30
+STK0007,Fitting 0007,IT,Thailand WH-1,Thailand,67,794.7,2026-02-16
+STK0008,Fastener 0008,Stationery,Thailand WH-2,Thailand,73,759.26,2026-03-15
+STK0009,Panel 0009,Piping,Hong Kong WH-2,Hong Kong,73,468.8,2026-07-03
+STK0010,Sensor 0010,Safety,Singapore WH-1,Singapore,58,793.87,2026-07-15
+STK0011,Fitting 0011,Tools,Hong Kong WH-2,Hong Kong,75,269.3,2025-06-08
+STK0012,Sensor 0012,Consumables,India WH-1,India,184,408.12,2025-10-01
+STK0013,Panel 0013,Safety,India WH-3,India,24,319.05,2025-07-18
+STK0014,Cable 0014,Safety,Hong Kong WH-2,Hong Kong,102,474.13,2026-06-10
+STK0015,Cable 0015,Consumables,India WH-1,India,432,403.26,2026-01-21
+STK0016,Cable 0016,Stationery,Malaysia WH-1,Malaysia,119,302.92,2025-09-29
+STK0017,Panel 0017,Mechanical,Thailand WH-1,Thailand,84,845.85,2025-03-11
+STK0018,Fastener 0018,Mechanical,Singapore WH-1,Singapore,69,444.76,2025-12-22
+STK0019,Valve 0019,Safety,India WH-1,India,138,44.26,2025-11-23
+STK0020,Fastener 0020,Tools,Thailand WH-3,Thailand,65,155.46,2025-04-09
+STK0021,Sensor 0021,Electrical,Singapore WH-3,Singapore,111,546.82,2025-12-18
+STK0022,Fastener 0022,Electrical,Thailand WH-3,Thailand,167,194.05,2026-07-20
+STK0023,Pump 0023,Safety,Hong Kong WH-3,Hong Kong,89,100.05,2026-03-30
+STK0024,Tool 0024,Electrical,Thailand WH-3,Thailand,41,382.67,2025-09-21
+STK0025,Sensor 0025,Electrical,India WH-1,India,308,69.81,2025-08-31
+STK0026,Sensor 0026,Consumables,Malaysia WH-1,Malaysia,79,91.79,2025-12-27
+STK0027,Sensor 0027,Tools,Thailand WH-3,Thailand,22,211.88,2025-06-16
+STK0028,Valve 0028,Piping,Singapore WH-3,Singapore,20,84.19,2025-12-30
+STK0029,Pump 0029,Mechanical,Malaysia WH-3,Malaysia,11,272.9,2025-05-18
+STK0030,Coupling 0030,Piping,Malaysia WH-2,Malaysia,98,432.18,2025-07-02
+STK0031,Tool 0031,Electrical,Hong Kong WH-3,Hong Kong,44,814.56,2026-04-20
+STK0032,Valve 0032,Safety,Singapore WH-3,Singapore,159,183.09,2025-02-27
+STK0033,Coupling 0033,Mechanical,India WH-2,India,45,238.24,2025-05-27
+STK0034,Seal 0034,Piping,Malaysia WH-3,Malaysia,48,120.45,2025-11-12
+STK0035,Fastener 0035,Stationery,Singapore WH-1,Singapore,71,784.02,2025-08-24
+STK0036,Valve 0036,Stationery,Malaysia WH-1,Malaysia,59,833.81,2026-03-27
+STK0037,Cable 0037,Stationery,Thailand WH-3,Thailand,34,733.63,2025-05-29
+STK0038,Tool 0038,Piping,Malaysia WH-1,Malaysia,48,506.89,2025-10-28
+STK0039,Fitting 0039,Electrical,Hong Kong WH-3,Hong Kong,61,438.67,2025-06-06
+STK0040,Tool 0040,Consumables,Singapore WH-2,Singapore,56,261.75,2026-02-05
+STK0041,Seal 0041,Mechanical,Malaysia WH-2,Malaysia,89,145.66,2025-08-07
+STK0042,Panel 0042,Mechanical,Malaysia WH-3,Malaysia,39,445.66,2026-01-12
+STK0043,Panel 0043,IT,Thailand WH-3,Thailand,61,644.14,2026-01-03
+STK0044,Fitting 0044,Mechanical,Singapore WH-1,Singapore,31,401.35,2025-12-25
+STK0045,Pump 0045,Tools,Hong Kong WH-1,Hong Kong,66,810.48,2026-07-20
+STK0046,Valve 0046,Stationery,Singapore WH-1,Singapore,44,676.83,2026-03-24
+STK0047,Sensor 0047,Consumables,Singapore WH-2,Singapore,221,625.19,2025-12-06
+STK0048,Seal 0048,Stationery,Singapore WH-1,Singapore,35,51.04,2026-07-25
+STK0049,Panel 0049,Mechanical,India WH-1,India,26,671.34,2025-12-24
+STK0050,Coupling 0050,Safety,India WH-2,India,84,813.12,2025-03-25
+STK0051,Fitting 0051,Tools,India WH-1,India,60,352.67,2025-04-12
+STK0052,Coupling 0052,Tools,Singapore WH-1,Singapore,244,583.86,2026-02-01
+STK0053,Cable 0053,Tools,Hong Kong WH-1,Hong Kong,21,463.56,2026-06-10
+STK0054,Coupling 0054,Electrical,Hong Kong WH-1,Hong Kong,44,80.71,2025-04-02
+STK0055,Fastener 0055,Safety,India WH-1,India,90,763.01,2025-08-23
+STK0056,Tool 0056,Piping,India WH-1,India,61,413.85,2025-07-28
+STK0057,Tool 0057,Electrical,Hong Kong WH-1,Hong Kong,54,813.58,2026-04-25
+STK0058,Valve 0058,Consumables,Thailand WH-1,Thailand,65,648.4,2025-12-23
+STK0059,Valve 0059,Consumables,Singapore WH-1,Singapore,17,345.25,2026-04-28
+STK0060,Fitting 0060,Piping,Thailand WH-3,Thailand,31,690.48,2025-03-12
+STK0061,Cable 0061,Consumables,Malaysia WH-1,Malaysia,28,693.31,2025-06-10
+STK0062,Coupling 0062,IT,Thailand WH-2,Thailand,35,836.35,2025-11-12
+STK0063,Valve 0063,Safety,Malaysia WH-2,Malaysia,33,563.08,2026-03-20
+STK0064,Valve 0064,Stationery,Singapore WH-2,Singapore,119,102.06,2025-12-25
+STK0065,Coupling 0065,Tools,Thailand WH-3,Thailand,127,53.42,2025-04-03
+STK0066,Fitting 0066,Electrical,Malaysia WH-3,Malaysia,52,414.48,2025-09-12
+STK0067,Valve 0067,Safety,Singapore WH-1,Singapore,36,126.24,2025-10-29
+STK0068,Fastener 0068,Tools,Hong Kong WH-3,Hong Kong,111,174.14,2026-04-10
+STK0069,Panel 0069,Tools,Malaysia WH-1,Malaysia,25,679.8,2025-06-04
+STK0070,Panel 0070,Stationery,Singapore WH-2,Singapore,46,42.88,2025-04-14
+STK0071,Tool 0071,Mechanical,Thailand WH-3,Thailand,42,830.78,2025-11-09
+STK0072,Fastener 0072,Stationery,Hong Kong WH-1,Hong Kong,8,141.46,2025-03-17
+STK0073,Pump 0073,Tools,Hong Kong WH-3,Hong Kong,78,466.21,2025-06-14
+STK0074,Seal 0074,Electrical,Singapore WH-3,Singapore,36,391.19,2026-01-11
+STK0075,Valve 0075,Safety,Singapore WH-1,Singapore,46,187.81,2026-04-03
+STK0076,Coupling 0076,Electrical,Singapore WH-2,Singapore,106,800.12,2026-01-09
+STK0077,Fastener 0077,Consumables,Malaysia WH-1,Malaysia,61,681.52,2026-07-31
+STK0078,Cable 0078,Mechanical,India WH-2,India,62,498.02,2026-04-10
+STK0079,Pump 0079,Safety,Hong Kong WH-3,Hong Kong,28,546.64,2025-06-12
+STK0080,Seal 0080,Electrical,Thailand WH-2,Thailand,69,665.27,2026-01-07
+STK0081,Fitting 0081,Tools,Hong Kong WH-1,Hong Kong,167,426.22,2025-08-22
+STK0082,Pump 0082,IT,Hong Kong WH-2,Hong Kong,172,261.02,2026-06-11
+STK0083,Cable 0083,Mechanical,Hong Kong WH-2,Hong Kong,82,398.22,2026-04-24
+STK0084,Tool 0084,Stationery,Hong Kong WH-1,Hong Kong,81,150.34,2025-07-19
+STK0085,Cable 0085,Piping,Hong Kong WH-1,Hong Kong,143,576.76,2026-01-20
+STK0086,Fastener 0086,Stationery,Malaysia WH-2,Malaysia,32,398.88,2025-11-30
+STK0087,Valve 0087,Mechanical,India WH-1,India,132,155.84,2025-10-26
+STK0088,Coupling 0088,Mechanical,India WH-3,India,22,48.07,2026-03-13
+STK0089,Valve 0089,Safety,India WH-2,India,57,660.15,2026-02-27
+STK0090,Fitting 0090,Piping,Singapore WH-1,Singapore,59,92.07,2026-06-28
+STK0091,Fastener 0091,Stationery,Thailand WH-1,Thailand,102,826.32,2025-12-12
+STK0092,Panel 0092,Safety,Singapore WH-3,Singapore,39,112.18,2025-08-14
+STK0093,Coupling 0093,Piping,Malaysia WH-2,Malaysia,68,799.69,2026-04-14
+STK0094,Valve 0094,Electrical,India WH-2,India,6,359.03,2026-07-14
+STK0095,Valve 0095,Mechanical,India WH-1,India,32,367.84,2026-02-05
+STK0096,Coupling 0096,IT,India WH-1,India,58,59.14,2025-11-26
+STK0097,Fitting 0097,Stationery,India WH-2,India,48,813.91,2025-05-21
+STK0098,Fastener 0098,IT,Hong Kong WH-3,Hong Kong,408,832.45,2025-09-23
+STK0099,Seal 0099,IT,Malaysia WH-3,Malaysia,70,40.58,2025-07-05
+STK0100,Fastener 0100,Mechanical,Malaysia WH-2,Malaysia,104,320.02,2025-03-16
+STK0101,Coupling 0101,Consumables,Thailand WH-3,Thailand,27,117.77,2026-02-09
+STK0102,Fastener 0102,Tools,Singapore WH-2,Singapore,51,354.47,2025-06-24
+STK0103,Tool 0103,Consumables,Thailand WH-2,Thailand,107,97.42,2026-02-26
+STK0104,Fitting 0104,Consumables,India WH-2,India,60,678.94,2025-05-06
+STK0105,Valve 0105,Tools,Hong Kong WH-1,Hong Kong,74,329.71,2026-02-19
+STK0106,Coupling 0106,Safety,India WH-1,India,55,280.59,2025-09-25
+STK0107,Fastener 0107,Tools,Malaysia WH-3,Malaysia,102,285.4,2025-10-27
+STK0108,Fitting 0108,Piping,Singapore WH-1,Singapore,26,554.32,2026-04-10
+STK0109,Fitting 0109,Stationery,Malaysia WH-3,Malaysia,62,825.47,2025-11-12
+STK0110,Panel 0110,Safety,Hong Kong WH-2,Hong Kong,54,483.6,2026-03-28
+STK0111,Sensor 0111,Stationery,Singapore WH-3,Singapore,129,284.98,2026-07-30
+STK0112,Fastener 0112,Electrical,India WH-2,India,105,260.94,2026-01-30
+STK0113,Coupling 0113,IT,Thailand WH-1,Thailand,25,262.36,2025-11-09
+STK0114,Pump 0114,Consumables,Hong Kong WH-1,Hong Kong,161,706.39,2025-06-16
+STK0115,Tool 0115,Electrical,Hong Kong WH-1,Hong Kong,74,399.08,2025-03-02
+STK0116,Seal 0116,Mechanical,Hong Kong WH-3,Hong Kong,96,646.42,2025-10-23
+STK0117,Sensor 0117,Electrical,Thailand WH-3,Thailand,102,839.97,2025-06-03
+STK0118,Seal 0118,Piping,India WH-2,India,11,724.0,2025-11-10
+STK0119,Cable 0119,Electrical,Hong Kong WH-2,Hong Kong,39,170.0,2026-03-31
+STK0120,Seal 0120,Electrical,Singapore WH-3,Singapore,56,147.15,2025-05-04
+STK0121,Panel 0121,Mechanical,Singapore WH-3,Singapore,22,382.8,2025-04-09
+STK0122,Tool 0122,Tools,Thailand WH-2,Thailand,29,520.51,2026-02-24
+STK0123,Pump 0123,Electrical,Thailand WH-2,Thailand,123,430.41,2025-03-17
+STK0124,Panel 0124,Piping,Thailand WH-2,Thailand,135,584.1,2026-04-15
+STK0125,Fastener 0125,Safety,Thailand WH-1,Thailand,9,208.83,2025-03-07
+STK0126,Fastener 0126,Piping,Hong Kong WH-2,Hong Kong,95,348.33,2025-06-27
+STK0127,Fastener 0127,Mechanical,Malaysia WH-1,Malaysia,201,325.55,2025-06-20
+STK0128,Cable 0128,Electrical,India WH-2,India,45,153.33,2025-07-24
+STK0129,Fitting 0129,IT,Hong Kong WH-3,Hong Kong,57,672.14,2025-12-22
+STK0130,Panel 0130,Mechanical,Hong Kong WH-1,Hong Kong,63,732.05,2025-12-17
+STK0131,Cable 0131,Electrical,Hong Kong WH-2,Hong Kong,40,381.45,2026-07-22
+STK0132,Seal 0132,Piping,Singapore WH-3,Singapore,25,93.08,2026-06-15
+STK0133,Pump 0133,Piping,India WH-1,India,86,682.26,2025-06-30
+STK0134,Fitting 0134,Consumables,Malaysia WH-2,Malaysia,24,703.45,2026-05-01
+STK0135,Fastener 0135,Mechanical,Malaysia WH-2,Malaysia,51,511.94,2026-02-23
+STK0136,Cable 0136,Safety,Thailand WH-3,Thailand,61,658.41,2025-11-22
+STK0137,Pump 0137,Piping,Hong Kong WH-3,Hong Kong,126,115.26,2025-04-29
+STK0138,Valve 0138,Consumables,Thailand WH-1,Thailand,23,161.13,2025-03-01
+STK0139,Sensor 0139,Stationery,Singapore WH-2,Singapore,21,273.57,2025-07-05
+STK0140,Valve 0140,Consumables,Thailand WH-1,Thailand,25,394.86,2025-04-09
+STK0141,Seal 0141,IT,Hong Kong WH-2,Hong Kong,50,691.49,2025-03-07
+STK0142,Panel 0142,Electrical,Hong Kong WH-1,Hong Kong,24,832.64,2025-12-23
+STK0143,Coupling 0143,Tools,Thailand WH-1,Thailand,55,409.1,2025-10-02
+STK0144,Panel 0144,Tools,Singapore WH-1,Singapore,20,356.46,2026-02-06
+STK0145,Seal 0145,Tools,Thailand WH-2,Thailand,86,847.58,2026-01-23
+STK0146,Cable 0146,IT,Malaysia WH-2,Malaysia,44,424.76,2026-03-15
+STK0147,Coupling 0147,IT,Singapore WH-3,Singapore,49,326.88,2025-06-17
+STK0148,Valve 0148,Stationery,Thailand WH-3,Thailand,177,366.25,2025-03-03
+STK0149,Sensor 0149,Piping,India WH-1,India,64,81.89,2025-06-25
+STK0150,Tool 0150,Safety,Malaysia WH-2,Malaysia,44,462.73,2026-07-26
+STK0151,Fitting 0151,Electrical,Singapore WH-2,Singapore,10,384.69,2025-05-30
+STK0152,Tool 0152,Consumables,Singapore WH-2,Singapore,48,421.06,2025-09-06
+STK0153,Valve 0153,IT,Malaysia WH-3,Malaysia,30,97.73,2025-08-14
+STK0154,Coupling 0154,Consumables,Malaysia WH-3,Malaysia,135,736.16,2026-03-04
+STK0155,Seal 0155,Mechanical,Singapore WH-2,Singapore,82,529.5,2026-01-29
+STK0156,Sensor 0156,Mechanical,Singapore WH-2,Singapore,86,754.68,2026-06-04
+STK0157,Cable 0157,Tools,Malaysia WH-3,Malaysia,63,340.46,2025-06-14
+STK0158,Coupling 0158,Tools,Hong Kong WH-3,Hong Kong,100,187.55,2026-01-01
+STK0159,Cable 0159,Electrical,India WH-2,India,20,253.94,2026-07-18
+STK0160,Valve 0160,IT,India WH-1,India,138,755.08,2026-07-07
+STK0161,Valve 0161,Electrical,Thailand WH-2,Thailand,39,758.86,2026-01-15
+STK0162,Fitting 0162,Stationery,India WH-2,India,27,408.95,2026-01-10
+STK0163,Fastener 0163,IT,India WH-3,India,45,672.75,2025-12-15
+STK0164,Coupling 0164,Piping,Hong Kong WH-3,Hong Kong,7,246.99,2025-12-17
+STK0165,Pump 0165,Safety,India WH-2,India,14,636.6,2025-09-03
+STK0166,Pump 0166,Piping,Singapore WH-3,Singapore,18,705.13,2025-03-14
+STK0167,Fastener 0167,Consumables,Hong Kong WH-2,Hong Kong,49,385.81,2025-09-30
+STK0168,Sensor 0168,IT,Malaysia WH-3,Malaysia,50,560.28,2026-02-07
+STK0169,Seal 0169,Electrical,Thailand WH-3,Thailand,86,339.51,2025-11-03
+STK0170,Cable 0170,Piping,India WH-2,India,176,170.21,2025-05-13
+STK0171,Tool 0171,IT,Singapore WH-1,Singapore,28,779.8,2026-06-29
+STK0172,Coupling 0172,IT,Singapore WH-2,Singapore,126,176.25,2025-08-10
+STK0173,Sensor 0173,Piping,Hong Kong WH-1,Hong Kong,25,566.36,2026-06-21
+STK0174,Fastener 0174,Stationery,Hong Kong WH-3,Hong Kong,198,62.21,2025-12-13
+STK0175,Fitting 0175,IT,Singapore WH-2,Singapore,87,748.24,2026-01-15
+STK0176,Fitting 0176,Stationery,Singapore WH-1,Singapore,36,822.22,2025-05-22
+STK0177,Sensor 0177,Safety,Singapore WH-1,Singapore,49,522.73,2026-06-04
+STK0178,Seal 0178,Consumables,Hong Kong WH-2,Hong Kong,27,196.44,2026-03-08
+STK0179,Coupling 0179,Stationery,India WH-3,India,39,47.13,2025-07-17
+STK0180,Cable 0180,Safety,Hong Kong WH-1,Hong Kong,127,838.58,2026-01-05
+STK0181,Pump 0181,Tools,Thailand WH-1,Thailand,25,427.52,2025-05-01
+STK0182,Fastener 0182,Stationery,Thailand WH-2,Thailand,52,730.23,2025-10-25
+STK0183,Valve 0183,Electrical,Hong Kong WH-3,Hong Kong,45,659.66,2026-03-09
+STK0184,Sensor 0184,Safety,India WH-2,India,338,770.44,2026-02-20
+STK0185,Pump 0185,Piping,Hong Kong WH-2,Hong Kong,32,323.37,2026-01-18
+STK0186,Cable 0186,Mechanical,Hong Kong WH-2,Hong Kong,27,664.09,2025-09-10
+STK0187,Seal 0187,Safety,Singapore WH-2,Singapore,57,782.62,2026-06-12
+STK0188,Coupling 0188,Mechanical,Thailand WH-3,Thailand,28,735.88,2026-03-25
+STK0189,Sensor 0189,Mechanical,India WH-3,India,80,685.28,2025-12-03
+STK0190,Fastener 0190,Consumables,Singapore WH-3,Singapore,30,436.5,2026-07-25
+STK0191,Fastener 0191,Piping,Thailand WH-1,Thailand,129,838.73,2026-01-10
+STK0192,Fitting 0192,Tools,Malaysia WH-2,Malaysia,23,477.46,2026-06-04
+STK0193,Panel 0193,IT,Hong Kong WH-3,Hong Kong,131,327.81,2025-08-25
+STK0194,Seal 0194,Safety,India WH-2,India,142,391.35,2026-02-07
+STK0195,Tool 0195,Safety,Singapore WH-2,Singapore,86,428.04,2026-07-14
+STK0196,Sensor 0196,Mechanical,Malaysia WH-3,Malaysia,216,294.89,2025-12-23
+STK0197,Valve 0197,Mechanical,Thailand WH-3,Thailand,60,743.7,2026-02-10
+STK0198,Coupling 0198,Stationery,Singapore WH-2,Singapore,140,553.04,2025-08-05
+STK0199,Valve 0199,Mechanical,Singapore WH-1,Singapore,9,752.86,2025-06-06
+STK0200,Valve 0200,Tools,Singapore WH-2,Singapore,61,44.33,2025-11-23
+STK0201,Sensor 0201,Electrical,Singapore WH-3,Singapore,18,35.2,2025-05-04
+STK0202,Pump 0202,Mechanical,Malaysia WH-1,Malaysia,203,50.29,2025-05-18
+STK0203,Coupling 0203,Safety,Hong Kong WH-1,Hong Kong,12,474.08,2025-12-20
+STK0204,Panel 0204,Safety,Malaysia WH-2,Malaysia,87,52.33,2025-04-14
+STK0205,Fastener 0205,Electrical,Thailand WH-2,Thailand,39,125.38,2026-06-24
+STK0206,Sensor 0206,Electrical,Thailand WH-1,Thailand,45,463.46,2026-03-22
+STK0207,Cable 0207,Consumables,India WH-2,India,35,256.17,2025-09-02
+STK0208,Pump 0208,Tools,Singapore WH-1,Singapore,74,741.89,2025-12-16
+STK0209,Coupling 0209,IT,Hong Kong WH-3,Hong Kong,39,389.75,2025-11-09
+STK0210,Pump 0210,Consumables,Hong Kong WH-1,Hong Kong,6,269.48,2025-06-29
+STK0211,Fastener 0211,Electrical,Thailand WH-2,Thailand,78,330.04,2025-04-07
+STK0212,Fitting 0212,Tools,Singapore WH-1,Singapore,65,829.36,2025-11-17
+STK0213,Seal 0213,IT,Thailand WH-1,Thailand,59,105.53,2025-08-31
+STK0214,Fitting 0214,Mechanical,Malaysia WH-2,Malaysia,63,252.29,2026-01-26
+STK0215,Pump 0215,Tools,Singapore WH-3,Singapore,31,308.22,2025-12-20
+STK0216,Coupling 0216,Tools,Malaysia WH-3,Malaysia,99,218.7,2025-04-29
+STK0217,Fastener 0217,Stationery,India WH-1,India,31,196.26,2026-06-20
+STK0218,Sensor 0218,Consumables,Hong Kong WH-3,Hong Kong,65,747.63,2026-07-29
+STK0219,Valve 0219,IT,Malaysia WH-2,Malaysia,10,526.78,2026-02-04
+STK0220,Fastener 0220,Mechanical,India WH-2,India,31,283.35,2026-05-14
+STK0221,Pump 0221,Consumables,Singapore WH-1,Singapore,59,248.47,2025-04-22
+STK0222,Seal 0222,Safety,Thailand WH-3,Thailand,38,765.32,2025-07-13
+STK0223,Cable 0223,Piping,Thailand WH-3,Thailand,9,769.58,2025-12-05
+STK0224,Tool 0224,Electrical,Malaysia WH-1,Malaysia,63,643.43,2026-05-04
+STK0225,Cable 0225,Electrical,Singapore WH-3,Singapore,49,505.14,2025-04-25
+STK0226,Panel 0226,Tools,Malaysia WH-1,Malaysia,17,720.62,2025-08-24
+STK0227,Sensor 0227,Electrical,Malaysia WH-1,Malaysia,25,384.15,2025-12-03
+STK0228,Pump 0228,Electrical,Singapore WH-2,Singapore,31,449.99,2025-05-04
+STK0229,Cable 0229,Safety,Thailand WH-1,Thailand,69,364.71,2025-05-08
+STK0230,Fitting 0230,Mechanical,Singapore WH-3,Singapore,23,777.65,2025-05-28
+STK0231,Panel 0231,Piping,Hong Kong WH-3,Hong Kong,56,303.21,2025-04-26
+STK0232,Pump 0232,Stationery,India WH-3,India,29,501.7,2026-06-15
+STK0233,Fitting 0233,Safety,Singapore WH-1,Singapore,170,726.25,2025-03-04
+STK0234,Panel 0234,Tools,Hong Kong WH-3,Hong Kong,78,658.35,2025-04-22
+STK0235,Cable 0235,Tools,Thailand WH-1,Thailand,46,718.73,2026-07-02
+STK0236,Coupling 0236,Mechanical,India WH-3,India,29,507.88,2026-07-17
+STK0237,Sensor 0237,IT,India WH-1,India,53,376.22,2026-02-19
+STK0238,Fastener 0238,Stationery,Thailand WH-3,Thailand,27,39.95,2026-05-01
+STK0239,Tool 0239,IT,Malaysia WH-1,Malaysia,45,59.62,2026-02-07
+STK0240,Tool 0240,Tools,Singapore WH-2,Singapore,63,265.06,2025-09-01
+STK0241,Panel 0241,Consumables,Hong Kong WH-1,Hong Kong,63,312.08,2025-07-08
+STK0242,Fitting 0242,IT,Hong Kong WH-3,Hong Kong,23,167.36,2025-07-21
+STK0243,Coupling 0243,Mechanical,India WH-2,India,73,79.26,2025-10-21
+STK0244,Fastener 0244,Tools,India WH-3,India,43,790.85,2026-04-09
+STK0245,Tool 0245,Electrical,Malaysia WH-1,Malaysia,79,560.84,2025-12-17
+STK0246,Coupling 0246,Mechanical,Thailand WH-2,Thailand,192,624.01,2025-11-16
+STK0247,Valve 0247,Consumables,Hong Kong WH-1,Hong Kong,64,549.11,2026-01-09
+STK0248,Cable 0248,Consumables,Singapore WH-1,Singapore,57,456.83,2026-07-01
+STK0249,Coupling 0249,Stationery,Thailand WH-2,Thailand,60,372.91,2026-03-01
+STK0250,Tool 0250,Piping,India WH-3,India,133,455.82,2025-09-01
+STK0251,Valve 0251,Tools,Singapore WH-3,Singapore,67,376.44,2025-04-10
+STK0252,Fastener 0252,Safety,Hong Kong WH-1,Hong Kong,99,419.88,2025-07-03
+STK0253,Cable 0253,Consumables,India WH-1,India,71,230.69,2026-06-29
+STK0254,Tool 0254,Tools,Singapore WH-3,Singapore,35,300.74,2025-05-27
+STK0255,Seal 0255,Electrical,Singapore WH-1,Singapore,34,704.38,2025-11-15
+STK0256,Coupling 0256,Stationery,Singapore WH-1,Singapore,87,574.47,2026-07-21
+STK0257,Coupling 0257,IT,Malaysia WH-2,Malaysia,48,108.37,2025-12-24
+STK0258,Valve 0258,IT,Malaysia WH-3,Malaysia,30,705.68,2025-11-20
+STK0259,Fitting 0259,Electrical,Thailand WH-2,Thailand,34,143.36,2025-04-29
+STK0260,Cable 0260,Consumables,Malaysia WH-2,Malaysia,88,443.5,2025-12-17
+STK0261,Panel 0261,Safety,Malaysia WH-1,Malaysia,101,749.9,2026-07-16
+STK0262,Coupling 0262,IT,Malaysia WH-2,Malaysia,46,196.03,2025-04-26
+STK0263,Panel 0263,Tools,Hong Kong WH-2,Hong Kong,42,667.0,2025-07-07
+STK0264,Seal 0264,Safety,India WH-1,India,16,497.06,2026-05-18
+STK0265,Fastener 0265,Safety,Hong Kong WH-1,Hong Kong,22,185.38,2025-11-12
+STK0266,Pump 0266,Piping,Thailand WH-2,Thailand,229,367.67,2025-06-01
+STK0267,Panel 0267,IT,India WH-1,India,87,679.77,2026-02-24
+STK0268,Seal 0268,Consumables,Malaysia WH-3,Malaysia,126,454.54,2025-03-31
+STK0269,Pump 0269,Stationery,Singapore WH-3,Singapore,150,280.4,2025-07-16
+STK0270,Tool 0270,IT,Singapore WH-1,Singapore,69,239.95,2026-06-12
+STK0271,Tool 0271,Mechanical,Malaysia WH-1,Malaysia,96,830.48,2026-01-09
+STK0272,Seal 0272,Tools,Singapore WH-1,Singapore,23,566.68,2025-06-15
+STK0273,Pump 0273,Electrical,India WH-2,India,135,566.43,2026-05-25
+STK0274,Tool 0274,Consumables,India WH-2,India,35,201.36,2026-05-21
+STK0275,Sensor 0275,Tools,Singapore WH-2,Singapore,15,475.22,2025-04-07
+STK0276,Panel 0276,Safety,Singapore WH-1,Singapore,97,158.34,2026-03-16
+STK0277,Cable 0277,Stationery,Malaysia WH-3,Malaysia,179,803.06,2025-12-07
+STK0278,Sensor 0278,Tools,India WH-3,India,537,700.41,2025-06-17
+STK0279,Panel 0279,Tools,Singapore WH-3,Singapore,48,116.91,2026-07-28
+STK0280,Valve 0280,Stationery,Malaysia WH-1,Malaysia,270,663.56,2025-03-28

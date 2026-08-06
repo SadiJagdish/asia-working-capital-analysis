@@ -1,0 +1,5 @@
+scenario,dso_improvement_days,ar_cash_release_hkd,inventory_release_pct,inventory_cash_release_hkd,total_cash_release_hkd
+Base,0,0.0,0.0,0.0,0.0
+Moderate,5,1468232.54,0.05,469356.38,1937588.91
+Target,10,2936465.08,0.1,938712.75,3875177.83
+Stretch,15,4404697.61,0.15,1408069.13,5812766.74

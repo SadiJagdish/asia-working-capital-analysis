@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workbook source-platform="win" version="18.1" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <preferences><preference name="ui.encoding.shelf.height" value="24"/><preference name="ui.shelf.height" value="26"/></preferences>
+  <datasources>
+    <datasource caption="APAC Working Capital" inline="true" name="federated.apacworkingcapital" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="tableau_long" name="textscan.apacworkingcapital"><connection class="textscan" directory="Data" filename="tableau_long.csv"/></named-connection>
+        </named-connections>
+        <relation connection="textscan.apacworkingcapital" name="tableau_long.csv" table="[tableau_long#csv]" type="table">
+          <columns gridOrigin="A1:F44:no:A1:F44" header="yes" outcome="6">
+            <column datatype="string" name="view_type" ordinal="0"/>
+            <column datatype="string" name="country" ordinal="1"/>
+            <column datatype="string" name="label" ordinal="2"/>
+            <column datatype="real" name="metric_value" ordinal="3"/>
+            <column datatype="string" name="metric_name" ordinal="4"/>
+            <column datatype="integer" name="sort_order" ordinal="5"/>
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled="yes"/>
+      <column datatype="string" name="[view_type]" role="dimension" type="nominal"/>
+      <column datatype="string" name="[country]" role="dimension" type="nominal"/>
+      <column datatype="string" name="[label]" role="dimension" type="nominal"/>
+      <column datatype="real" default-format="n#,##0.0" name="[metric_value]" role="measure" type="quantitative"/>
+      <column datatype="string" name="[metric_name]" role="dimension" type="nominal"/>
+      <column datatype="integer" name="[sort_order]" role="dimension" type="ordinal"/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="CCC by Country">
+  <table>
+    <view>
+      <datasources><datasource caption="APAC Working Capital" name="federated.apacworkingcapital"/></datasources>
+      <datasource-dependencies datasource="federated.apacworkingcapital">
+        <column datatype="string" name="[view_type]" role="dimension" type="nominal"/>
+        <column datatype="string" name="[label]" role="dimension" type="nominal"/>
+        <column datatype="real" default-format="n#,##0.0" name="[metric_value]" role="measure" type="quantitative"/>
+        <column datatype="integer" name="[sort_order]" role="dimension" type="ordinal"/>
+        <column-instance column="[view_type]" derivation="None" name="[none:view_type:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[label]" derivation="None" name="[none:label:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[metric_value]" derivation="Sum" name="[sum:metric_value:qk]" pivot="key" type="quantitative"/>
+      </datasource-dependencies>
+      <filter class="categorical" column="[federated.apacworkingcapital].[none:view_type:nk]"><groupfilter function="member" level="[none:view_type:nk]" member="&quot;CCC by Country&quot;"/></filter>
+      <slices><column>[federated.apacworkingcapital].[none:view_type:nk]</column></slices>
+      <aggregation value="true"/>
+    </view>
+    <panes><pane><view><breakdown value="auto"/></view><mark class="Bar"/></pane></panes>
+    <rows>[federated.apacworkingcapital].[none:label:nk]</rows>
+    <cols>[federated.apacworkingcapital].[sum:metric_value:qk]</cols>
+  </table>
+</worksheet>
+    <worksheet name="DSO by Country">
+  <table>
+    <view>
+      <datasources><datasource caption="APAC Working Capital" name="federated.apacworkingcapital"/></datasources>
+      <datasource-dependencies datasource="federated.apacworkingcapital">
+        <column datatype="string" name="[view_type]" role="dimension" type="nominal"/>
+        <column datatype="string" name="[label]" role="dimension" type="nominal"/>
+        <column datatype="real" default-format="n#,##0.0" name="[metric_value]" role="measure" type="quantitative"/>
+        <column datatype="integer" name="[sort_order]" role="dimension" type="ordinal"/>
+        <column-instance column="[view_type]" derivation="None" name="[none:view_type:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[label]" derivation="None" name="[none:label:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[metric_value]" derivation="Sum" name="[sum:metric_value:qk]" pivot="key" type="quantitative"/>
+      </datasource-dependencies>
+      <filter class="categorical" column="[federated.apacworkingcapital].[none:view_type:nk]"><groupfilter function="member" level="[none:view_type:nk]" member="&quot;DSO by Country&quot;"/></filter>
+      <slices><column>[federated.apacworkingcapital].[none:view_type:nk]</column></slices>
+      <aggregation value="true"/>
+    </view>
+    <panes><pane><view><breakdown value="auto"/></view><mark class="Bar"/></pane></panes>
+    <rows>[federated.apacworkingcapital].[none:label:nk]</rows>
+    <cols>[federated.apacworkingcapital].[sum:metric_value:qk]</cols>
+  </table>
+</worksheet>
+    <worksheet name="Top Overdue Customers">
+  <table>
+    <view>
+      <datasources><datasource caption="APAC Working Capital" name="federated.apacworkingcapital"/></datasources>
+      <datasource-dependencies datasource="federated.apacworkingcapital">
+        <column datatype="string" name="[view_type]" role="dimension" type="nominal"/>
+        <column datatype="string" name="[label]" role="dimension" type="nominal"/>
+        <column datatype="real" default-format="n#,##0.0" name="[metric_value]" role="measure" type="quantitative"/>
+        <column datatype="integer" name="[sort_order]" role="dimension" type="ordinal"/>
+        <column-instance column="[view_type]" derivation="None" name="[none:view_type:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[label]" derivation="None" name="[none:label:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[metric_value]" derivation="Sum" name="[sum:metric_value:qk]" pivot="key" type="quantitative"/>
+      </datasource-dependencies>
+      <filter class="categorical" column="[federated.apacworkingcapital].[none:view_type:nk]"><groupfilter function="member" level="[none:view_type:nk]" member="&quot;Top Overdue Customers&quot;"/></filter>
+      <slices><column>[federated.apacworkingcapital].[none:view_type:nk]</column></slices>
+      <aggregation value="true"/>
+    </view>
+    <panes><pane><view><breakdown value="auto"/></view><mark class="Bar"/></pane></panes>
+    <rows>[federated.apacworkingcapital].[none:label:nk]</rows>
+    <cols>[federated.apacworkingcapital].[sum:metric_value:qk]</cols>
+  </table>
+</worksheet>
+    <worksheet name="Inventory Aging">
+  <table>
+    <view>
+      <datasources><datasource caption="APAC Working Capital" name="federated.apacworkingcapital"/></datasources>
+      <datasource-dependencies datasource="federated.apacworkingcapital">
+        <column datatype="string" name="[view_type]" role="dimension" type="nominal"/>
+        <column datatype="string" name="[label]" role="dimension" type="nominal"/>
+        <column datatype="real" default-format="n#,##0.0" name="[metric_value]" role="measure" type="quantitative"/>
+        <column datatype="integer" name="[sort_order]" role="dimension" type="ordinal"/>
+        <column-instance column="[view_type]" derivation="None" name="[none:view_type:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[label]" derivation="None" name="[none:label:nk]" pivot="key" type="nominal"/>
+        <column-instance column="[metric_value]" derivation="Sum" name="[sum:metric_value:qk]" pivot="key" type="quantitative"/>
+      </datasource-dependencies>
+      <filter class="categorical" column="[federated.apacworkingcapital].[none:view_type:nk]"><groupfilter function="member" level="[none:view_type:nk]" member="&quot;Inventory Aging&quot;"/></filter>
+      <slices><column>[federated.apacworkingcapital].[none:view_type:nk]</column></slices>
+      <aggregation value="true"/>
+    </view>
+    <panes><pane><view><breakdown value="auto"/></view><mark class="Bar"/></pane></panes>
+    <rows>[federated.apacworkingcapital].[none:label:nk]</rows>
+    <cols>[federated.apacworkingcapital].[sum:metric_value:qk]</cols>
+  </table>
+</worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="APAC Working Capital Control Room">
+      <size maxheight="900" maxwidth="1400" minheight="900" minwidth="1400" sizing-mode="fixed"/>
+      <zones>
+        <zone id="1" type-v2="layout-basic">
+          <zone id="2" param="vert" type-v2="layout-flow">
+            <zone id="3" type-v2="title"/>
+            <zone id="4" param="horz" type-v2="layout-flow">
+              <zone id="5" name="CCC by Country"/>
+              <zone id="6" name="DSO by Country"/>
+            </zone>
+            <zone id="7" param="horz" type-v2="layout-flow">
+              <zone id="8" name="Top Overdue Customers"/>
+              <zone id="9" name="Inventory Aging"/>
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="worksheet" name="CCC by Country"><cards><edge name="left"><strip size="160"><card type="pages"/><card type="filters"/><card type="marks"/></strip></edge><edge name="top"><strip size="2147483647"><card type="columns"/></strip><strip size="2147483647"><card type="rows"/></strip></edge></cards></window>
+    <window class="worksheet" name="DSO by Country"><cards><edge name="left"><strip size="160"><card type="pages"/><card type="filters"/><card type="marks"/></strip></edge><edge name="top"><strip size="2147483647"><card type="columns"/></strip><strip size="2147483647"><card type="rows"/></strip></edge></cards></window>
+    <window class="worksheet" name="Top Overdue Customers"><cards><edge name="left"><strip size="160"><card type="pages"/><card type="filters"/><card type="marks"/></strip></edge><edge name="top"><strip size="2147483647"><card type="columns"/></strip><strip size="2147483647"><card type="rows"/></strip></edge></cards></window>
+    <window class="worksheet" name="Inventory Aging"><cards><edge name="left"><strip size="160"><card type="pages"/><card type="filters"/><card type="marks"/></strip></edge><edge name="top"><strip size="2147483647"><card type="columns"/></strip><strip size="2147483647"><card type="rows"/></strip></edge></cards></window>
+    <window class="dashboard" name="APAC Working Capital Control Room"><viewpoints><viewpoint name="CCC by Country"/><viewpoint name="DSO by Country"/><viewpoint name="Top Overdue Customers"/><viewpoint name="Inventory Aging"/></viewpoints></window>
+  </windows>
+</workbook>

@@ -1,0 +1,141 @@
+{
+  "as_of_date": "2026-08-01",
+  "ttm_revenue_hkd": 107180975.27,
+  "open_ar_hkd": 58366006.49,
+  "open_ap_hkd": 23279276.26,
+  "inventory_hkd": 9387127.54,
+  "cogs_assumption": 0.72,
+  "cogs_hkd": 77170302.19,
+  "dso_days": 198.8,
+  "dpo_days": 110.1,
+  "dio_days": 44.4,
+  "cash_conversion_cycle_days": 133.1,
+  "duplicate_invoice_rows_removed": 12,
+  "duplicate_payment_rows_removed": 8,
+  "invalid_due_dates_corrected": 10,
+  "early_paid_supplier_invoices": 305,
+  "top_overdue_customers": [
+    {
+      "customer_id": "CUST037",
+      "customer_name": "Nova Industries 37",
+      "country": "Malaysia",
+      "industry": "Construction",
+      "risk_category": "Low",
+      "credit_terms_days": 30,
+      "sales_hkd": 4695195.83711907,
+      "open_ar_hkd": 1961219.2877101104,
+      "invoice_count": 30,
+      "overdue_ar_hkd": 1690128.1850692902,
+      "avg_days_overdue_weighted": 224.22930627045437
+    },
+    {
+      "customer_id": "CUST012",
+      "customer_name": "Blue Holdings 12",
+      "country": "Hong Kong",
+      "industry": "Construction",
+      "risk_category": "Low",
+      "credit_terms_days": 45,
+      "sales_hkd": 3484517.89408589,
+      "open_ar_hkd": 1838473.29621435,
+      "invoice_count": 24,
+      "overdue_ar_hkd": 1583711.78858556,
+      "avg_days_overdue_weighted": 314.14192105245
+    },
+    {
+      "customer_id": "CUST031",
+      "customer_name": "Apex Supply 31",
+      "country": "Malaysia",
+      "industry": "Technology",
+      "risk_category": "Low",
+      "credit_terms_days": 30,
+      "sales_hkd": 4608785.41637435,
+      "open_ar_hkd": 1522587.7388015902,
+      "invoice_count": 34,
+      "overdue_ar_hkd": 1465748.1548034,
+      "avg_days_overdue_weighted": 309.70963393596486
+    },
+    {
+      "customer_id": "CUST049",
+      "customer_name": "Summit Group 49",
+      "country": "Malaysia",
+      "industry": "Hospitality",
+      "risk_category": "Medium",
+      "credit_terms_days": 30,
+      "sales_hkd": 4036896.34309264,
+      "open_ar_hkd": 1623185.8876480798,
+      "invoice_count": 26,
+      "overdue_ar_hkd": 1441511.3553715,
+      "avg_days_overdue_weighted": 228.5055761300557
+    },
+    {
+      "customer_id": "CUST026",
+      "customer_name": "Metro Industries 26",
+      "country": "Malaysia",
+      "industry": "Retail",
+      "risk_category": "High",
+      "credit_terms_days": 30,
+      "sales_hkd": 3392711.87113626,
+      "open_ar_hkd": 1369654.30149364,
+      "invoice_count": 27,
+      "overdue_ar_hkd": 1369654.30149364,
+      "avg_days_overdue_weighted": 242.4319425034521
+    }
+  ],
+  "country_metrics": [
+    {
+      "country": "Hong Kong",
+      "sales_ttm_hkd": 20526375.57236756,
+      "open_ar_hkd": 12533492.37194646,
+      "open_ap_hkd": 4850405.63227894,
+      "inventory_hkd": 2005046.21,
+      "dso_days": 222.87055499066847,
+      "dpo_days": 119.79154234593584,
+      "dio_days": 49.5190703994631,
+      "cash_conversion_cycle_days": 152.59808304419573
+    },
+    {
+      "country": "Thailand",
+      "sales_ttm_hkd": 16975883.20124736,
+      "open_ar_hkd": 9650599.02001601,
+      "open_ap_hkd": 4806631.7636851,
+      "inventory_hkd": 1723297.78,
+      "dso_days": 207.4984023244822,
+      "dpo_days": 143.53864480590434,
+      "dio_days": 51.46219641934463,
+      "cash_conversion_cycle_days": 115.4219539379225
+    },
+    {
+      "country": "Malaysia",
+      "sales_ttm_hkd": 26689956.78307177,
+      "open_ar_hkd": 14691121.02223069,
+      "open_ap_hkd": 3877617.90008289,
+      "inventory_hkd": 1672630.64,
+      "dso_days": 200.90924899943036,
+      "dpo_days": 73.65080685975975,
+      "dio_days": 31.76965843171989,
+      "cash_conversion_cycle_days": 159.0281005713905
+    },
+    {
+      "country": "Singapore",
+      "sales_ttm_hkd": 11307709.908940291,
+      "open_ar_hkd": 6095595.01722665,
+      "open_ap_hkd": 4845225.86781251,
+      "inventory_hkd": 1881783.97,
+      "dso_days": 196.75886622530402,
+      "dpo_days": 217.21996368372118,
+      "dio_days": 84.36367194756875,
+      "cash_conversion_cycle_days": 63.90257448915156
+    },
+    {
+      "country": "India",
+      "sales_ttm_hkd": 31681049.80505547,
+      "open_ar_hkd": 15395199.06239502,
+      "open_ap_hkd": 4899395.09843552,
+      "inventory_hkd": 2104368.94,
+      "dso_days": 177.36936409466762,
+      "dpo_days": 78.39769015147637,
+      "dio_days": 33.67306796204119,
+      "cash_conversion_cycle_days": 132.64474190523242
+    }
+  ]
+}
